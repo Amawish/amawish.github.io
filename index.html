@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 💖</title>
+    <style>
+        /* --- CSS STYLING (Pink & Dreamy Aesthetic) --- */
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Pacifico&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #fff0f3; /* Soft cotton candy blush */
+            font-family: 'Fredoka', sans-serif;
+            color: #633a43;
+            text-align: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff9a9e, #fecfef);
+            padding: 60px 20px;
+            color: white;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: 0 6px 20px rgba(255, 154, 158, 0.3);
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 3.5rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            opacity: 0.95;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 2; /* Keeps content above floating hearts */
+        }
+
+        /* Scrapbook Card Style */
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 24px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 24px rgba(255, 182, 193, 0.4);
+            border: 2px dashed #ff85a2;
+        }
+
+        h2 {
+            font-family: 'Pacifico', cursive;
+            color: #ff477e;
+            margin-top: 0;
+            font-size: 2rem;
+        }
+
+        /* Photo Gallery Grid */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        /* Polaroid Photo Style */
+        .polaroid {
+            background: white;
+            padding: 15px 15px 35px 15px;
+            box-shadow: 0 6px 15px rgba(255, 182, 193, 0.3);
+            border-radius: 4px;
+            transform: rotate(-2deg);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .polaroid:nth-child(even) {
+            transform: rotate(3deg);
+        }
+
+        .polaroid:hover {
+            transform: scale(1.05) rotate(0deg);
+            box-shadow: 0 12px 25px rgba(255, 71, 126, 0.2);
+        }
+
+        .polaroid img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .caption {
+            font-family: 'Pacifico', cursive;
+            margin-top: 15px;
+            font-size: 1.2rem;
+            color: #ff477e;
+        }
+
+        /* Interactive Button */
+        .btn {
+            background: linear-gradient(135deg, #ff477e, #ff85a2);
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.2rem;
+            font-family: 'Fredoka', sans-serif;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(255, 71, 126, 0.4);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 71, 126, 0.6);
+        }
+
+        /* Love Letter Style */
+        #secret-message {
+            display: none;
+            margin-top: 25px;
+            font-size: 1.25rem;
+            line-height: 1.8;
+            text-align: left;
+            padding: 20px;
+            border-left: 4px solid #ff477e;
+            background: #fff5f7;
+            border-radius: 8px;
+        }
+
+        /* Floating Hearts Layer */
+        .heart {
+            position: absolute;
+            color: #ff7096;
+            pointer-events: none;
+            font-size: 1.5rem;
+            animation: floatUp 4s linear forwards;
+            z-index: 1;
+            opacity: 0.8;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) translateX(0) scale(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.8;
+            }
+            90% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-10vh) translateX(100px) scale(1.3);
+                opacity: 0;
+            }
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 30px;
+            font-size: 1rem;
+            color: #ff85a2;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER SECTION -->
+    <header>
+        <h1>Happy Birthday, Gorgeous! 🎂</h1>
+        <p class="subtitle">Move your mouse or tap the screen for a surprise ✨</p>
+    </header>
+
+    <div class="container">
+
+        <!-- MEMORY LANE / GALLERY SECTION -->
+        <div class="card">
+            <h2>Our Favorite Moments 🌸</h2>
+            <p>Every single day with you is my new favorite adventure.</p>
+            
+            <div class="gallery">
+                <!-- Photo 1 -->
+                <div class="polaroid">
+                    <img src="https://via.placeholder.com/300" alt="Memory 1">
+                    <div class="caption">Where it started 🗓️</div>
+                </div>
+                <!-- Photo 2 -->
+                <div class="polaroid">
+                    <img src="https://via.placeholder.com/300" alt="Memory 2">
+                    <div class="caption">Our favorite date ☕</div>
+                </div>
+                <!-- Photo 3 -->
+                <div class="polaroid">
+                    <img src="https://via.placeholder.com/300" alt="Memory 3">
+                    <div class="caption">Adventures together ✈️</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- INTERACTIVE LOVE LETTER SECTION -->
+        <div class="card">
+            <h2>A Special Message For You 💌</h2>
+            <p>I wrote down a few thoughts to remind you how deeply you are loved.</p>
+            <button class="btn" onclick="revealMessage()">Click to Open Letter</button>
+            
+            <div id="secret-message"></div>
+        </div>
+
+    </div>
+
+    <footer>
+        Made with 💕 just for you.
+    </footer>
+
+    <!-- JAVASCRIPT (The Interactive Magic) -->
+    <script>
+        // 1. FLOATING HEARTS GENERATOR
+        function createHeart(x, y) {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = ['💖', '💝', '🌸', '✨', '💕'][Math.floor(Math.random() * 5)];
+            
+            // If x and y coordinates are given (from cursor), use them, otherwise random positioning at bottom
+            if (x && y) {
+                heart.style.left = x + 'px';
+                heart.style.top = y + 'px';
+            } else {
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.top = '100vh';
+            }
+
+            // Randomize sizes and speeds
+            const duration = Math.random() * 3 + 3; // between 3s and 6s
+            heart.style.animationDuration = `${duration}s`;
+            heart.style.fontSize = Math.random() * 1.5 + 1 + 'rem';
+
+            document.body.appendChild(heart);
+
+            // Clean up elements after animation ends
+            setTimeout(() => {
+                heart.remove();
+            }, duration * 1000);
+        }
+
+        // Spawn a heart naturally every half-second
+        setInterval(() => createHeart(), 600);
+
+        // Spawn a heart where she moves her mouse or touches the screen
+        window.addEventListener('mousemove', (e) => {
+            if (Math.random() < 0.08) { // Soft rate limiting so it doesn't overload
+                createHeart(e.pageX, e.pageY);
+            }
+        });
+
+        window.addEventListener('touchmove', (e) => {
+            if (Math.random() < 0.1) {
+                createHeart(e.touches[0].pageX, e.touches[0].pageY);
+            }
+        });
+
+
+        // 2. LOVE LETTER TYPEWRITER EFFECT
+        const letterText = `Dear [Airiesya],\n\nHappy Birthday! Thank you for bringing so much warmth, laughter, and bright pink sunshine into my life. You make every ordinary day feel incredibly special just by being exactly who you are.\n\nI hope today brings you as much absolute happiness as you give to everyone around you! 💖\n\nAlways yours,\n[Amar]`;
+
+        let index = 0;
+        let typingStarted = false;
+
+        function typeWriter() {
+            if (index < letterText.length) {
+                let char = letterText.charAt(index);
+                // Convert newlines to breaks for HTML formatting
+                if (char === "\n") {
+                    document.getElementById("secret-message").innerHTML += "<br>";
+                } else {
+                    document.getElementById("secret-message").innerHTML += char;
+                }
+                index++;
+                setTimeout(typeWriter, 35); // Adjust typing speed here (lower = faster)
+            }
+        }
+
+        function revealMessage() {
+            var message = document.getElementById("secret-message");
+            var button = document.querySelector(".btn");
+            
+            if (!typingStarted) {
+                message.style.display = "block";
+                button.innerText = "Close Letter 🌸";
+                typingStarted = true;
+                typeWriter();
+            } else {
+                if (message.style.display === "block") {
+                    message.style.display = "none";
+                    button.innerText = "Open Letter 🌸";
+                } else {
+                    message.style.display = "block";
+                    button.innerText = "Close Letter 🌸";
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>
